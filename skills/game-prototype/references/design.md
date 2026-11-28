@@ -26,3 +26,5 @@
 | 2026-11-28 | e003完整三玩法切换观看：保留各Core、独立进度、自然整局、暂停及接管；见D:/GIT/RAID-2/prototypes/gameplay-gallery-e003/README.md | 真正分清用户分类与代表分支；补充多玩法完整循环/进度隔离基线，未声称趣味成立 |
 | 2026-11-28 | e003独立原型与录像实践；D:/GIT/RAID-2/docs/research/2026-11-28-independent-web-prototypes.md | 用户要求独立核心备份、完整CLI录像与持续快速探索；三包仓外构建、独立UI与完整输入结果回放通过。新增independent-web-games参考；历史适配不作新原型默认栈，未来吞吐量与趣味未证明 |
 | 2026-11-28 | 后继用户约束：纯前端、统一静态主页、方向分目录与Git迭代；D:/GIT/RAID-2/docs/research/2026-11-28-frontend-prototype-baseline.md | 收紧Web默认边界，规则全部在浏览器；旧C#包保留历史身份。新基线为方法校准，三套前端迁移及吞吐量尚未实测 |
+| 2026-11-28 | e004实际迁移三套独立纯前端；D:/GIT/RAID-2/docs/research/2026-11-28-pure-frontend-migration.md及prototypes/evidence/frontend/ | 14组实际模块检查、可见CLI操作/导入/仓外静态闭包、三场自然整局录像与原生播放采样通过；隔墙稳车及车型升级费缺陷已回归并重录。并行长录中断根因未知，改逐套完成。核心机制重建有微观简化；体验、跨平台与未来制作吞吐量仍未证明。方法正文沿用已更新基线 |
+| 2026-11-28 | 用户纠偏可见CLI窗口累积：复用Chrome/标签页，或先关旧测试窗口；已更新独立Web参考及RAID-2的.playwright/README.md | 实际关闭两个已完成的空白测试会话，仅留front-player；同会话tab-new/tab-close成功并保留主页。标签页共享存档，路由/监听器随测试页收尾；未重跑玩法或录像，原工程证据继续绑定原实现 |
