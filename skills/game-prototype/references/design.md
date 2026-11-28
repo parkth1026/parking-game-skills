@@ -21,3 +21,8 @@
 | 日期 | 实践与产物 | 结果与边界 |
 | --- | --- | --- |
 | 2026-11-28 | 用户要求以parking-game-workflow为统一入口整理方法体系；初版定义职责与交接 | 尚未用于新一轮完整游戏探索；静态/协议回归不能证明模型路由或体验有效性 |
+| 2026-11-28 | 实际经统一入口完成装甲布阵r001/e001：状态绑定、单假设推导、独立Web可玩闭环与浏览器操作；证据指针：D:/GIT/RAID-2/docs/experience/directions/armored-auto-battler/experiments/e001.md | 八项模型检查、六组探索对照与两场真实UI操作；发现并修正队列导航及浮点动画故障。用户感受待采集，不认证正式产品或趣味；未改方法正文 |
+| 2026-11-28 | 实际交付e002：六个代表入口、23项实际版本/数值/放映入口，真实Core代替再写JS规则；见D:/GIT/RAID-2/prototypes/workshop-e002/README.md | 发现早期配置不兼容当前火控、原型UI计划不匹配并修正；10组API检查通过，浏览器与用户感受分层记录；新增web-foundations参考 |
+| 2026-11-28 | e003完整三玩法切换观看：保留各Core、独立进度、自然整局、暂停及接管；见D:/GIT/RAID-2/prototypes/gameplay-gallery-e003/README.md | 真正分清用户分类与代表分支；补充多玩法完整循环/进度隔离基线，未声称趣味成立 |
+| 2026-11-28 | e003独立原型与录像实践；D:/GIT/RAID-2/docs/research/2026-11-28-independent-web-prototypes.md | 用户要求独立核心备份、完整CLI录像与持续快速探索；三包仓外构建、独立UI与完整输入结果回放通过。新增independent-web-games参考；历史适配不作新原型默认栈，未来吞吐量与趣味未证明 |
+| 2026-11-28 | 后继用户约束：纯前端、统一静态主页、方向分目录与Git迭代；D:/GIT/RAID-2/docs/research/2026-11-28-frontend-prototype-baseline.md | 收紧Web默认边界，规则全部在浏览器；旧C#包保留历史身份。新基线为方法校准，三套前端迁移及吞吐量尚未实测 |

@@ -21,3 +21,7 @@
 | 日期 | 实践与产物 | 结果与边界 |
 | --- | --- | --- |
 | 2026-11-28 | 用户要求以parking-game-workflow为统一入口整理方法体系；初版定义职责与交接 | 尚未用于新一轮完整游戏探索；静态/协议回归不能证明模型路由或体验有效性 |
+| 2026-11-28 | 实际经统一入口完成装甲布阵r001/e001：状态绑定、单假设推导、独立Web可玩闭环与浏览器操作；证据指针：D:/GIT/RAID-2/docs/experience/directions/armored-auto-battler/experiments/e001.md | 八项模型检查、六组探索对照与两场真实UI操作；发现并修正队列导航及浮点动画故障。用户感受待采集，不认证正式产品或趣味；未改方法正文 |
+| 2026-11-28 | e002检查实际双Core的23个入口、代表版本结算/跨轮、账本/支援/暂停/确定性恢复；真实UI另测；见D:/GIT/RAID-2/prototypes/workshop-e002/evidence | 10组API通过；加速规则、自然UI、模拟visibility处理器与待采集用户感受分别标记，不以初始化/绿灯替代体验 |
+| 2026-11-28 | e003所有浏览器验证用用户指定Playwright CLI 0.1.25及标准headless=false配置，三套自然4倍速走到整局终局、导入恢复与接管留证 | 三局自然失利原样保留，不脚本造赢；无Godot性能/真人感受结论 |
+| 2026-11-28 | e003独立原型与录像实践；D:/GIT/RAID-2/docs/research/2026-11-28-independent-web-prototypes.md | headed Playwright CLI录制三场自然完整对局及进度操作，原生播放器首中尾验证；自然试玩、包内API回放和仓外构建分别报告。原生标签未触发hidden，保留NOT_VERIFIED；工程与体验结论分开 |

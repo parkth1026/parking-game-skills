@@ -22,3 +22,6 @@
 | --- | --- | --- |
 | 2026-11-28 | 用户要求以parking-game-workflow为统一入口整理方法体系；初版定义职责与交接 | 尚未用于新一轮完整游戏探索；静态/协议回归不能证明模型路由或体验有效性 |
 | 2026-11-28 | 实际完成九个技能、八条文件路由、共享档案工具及项目兼容入口；从共享库和junction两种路径运行 | 35项工程回归通过，当前项目status/check与design路由成功；当前体验版本及token保持不变。尚未进行模型前向对照或完整游戏探索，不认证自然语言路由准确率 |
+| 2026-11-28 | 实际经统一入口完成装甲布阵r001/e001：状态绑定、单假设推导、独立Web可玩闭环与浏览器操作；证据指针：D:/GIT/RAID-2/docs/experience/directions/armored-auto-battler/experiments/e001.md | 八项模型检查、六组探索对照与两场真实UI操作；发现并修正队列导航及浮点动画故障。用户感受待采集，不认证正式产品或趣味；未改方法正文 |
+| 2026-11-28 | 实际处理装甲r001/e002代码迭代Web比较，用户纠正ABC概念误读后改查真实代码/配置；产品记录D:/GIT/RAID-2/docs/experience/directions/armored-auto-battler/experiments/e002.md | 已打通版本绑定双Core与来源链；感受未采集。跨代配置初始化不足以证明可玩，新增原型基线引用，未更换当前体验方向 |
+| 2026-11-28 | e003依用户原答重新定位三种原始体验，排除RAID/微版本；维护current与e002结束记录，见D:/GIT/RAID-2/docs/experience/directions/armored-auto-battler/experiments/e003.md | 不以配置数量代替玩法差异；具体代表分支仍为Agent映射，用户感受待校准 |

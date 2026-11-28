@@ -21,3 +21,5 @@
 | 日期 | 实践与产物 | 结果与边界 |
 | --- | --- | --- |
 | 2026-11-28 | 用户要求以parking-game-workflow为统一入口整理方法体系；初版定义职责与交接 | 尚未用于新一轮完整游戏探索；静态/协议回归不能证明模型路由或体验有效性 |
+| 2026-11-28 | e002工程载体定向研究：核对现有Core与Git留档，查MDN循环/可见性/DPR和Playwright Clock；见D:/GIT/RAID-2/docs/research/2026-11-28-web-prototype-engineering.md | 选择本机双Core适配，说明依赖/10Hz快照/完整历史程序未恢复的代价；官方事实与本作判断分开 |
+| 2026-11-28 | e003独立原型与录像实践；D:/GIT/RAID-2/docs/research/2026-11-28-independent-web-prototypes.md | 查Experimental Gameplay Project作者复盘、Godot官方、Fowler可替换架构及Playwright CLI上游；区分外部原则与项目推导，不声称唯一行业最佳或已证明未来制作速度 |
