@@ -1,0 +1,7 @@
+interface:
+  display_name: "parking-game-workflow"
+  short_description: "游戏方法论统一入口与按需路由"
+  default_prompt: "使用 $parking-game-workflow 处理当前项目任务，并保留方向、问题与证据的交接。"
+
+policy:
+  allow_implicit_invocation: true

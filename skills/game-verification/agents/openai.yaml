@@ -1,0 +1,7 @@
+interface:
+  display_name: "game-verification"
+  short_description: "工程、设计与体验分层验证"
+  default_prompt: "使用 $game-verification 处理当前项目任务，并保留方向、问题与证据的交接。"
+
+policy:
+  allow_implicit_invocation: true

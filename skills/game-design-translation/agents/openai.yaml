@@ -1,0 +1,7 @@
+interface:
+  display_name: "game-design-translation"
+  short_description: "感受到系统与数值的设计推导"
+  default_prompt: "使用 $game-design-translation 处理当前项目任务，并保留方向、问题与证据的交接。"
+
+policy:
+  allow_implicit_invocation: true

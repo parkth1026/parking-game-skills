@@ -1,0 +1,7 @@
+interface:
+  display_name: "game-prototype"
+  short_description: "可体验候选与原型比较"
+  default_prompt: "使用 $game-prototype 处理当前项目任务，并保留方向、问题与证据的交接。"
+
+policy:
+  allow_implicit_invocation: true

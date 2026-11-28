@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "stage": "experience",
+      "skill": "experience-compass",
+      "purpose": "体验方向与当前状态校准"
+    },
+    {
+      "stage": "research",
+      "skill": "game-research",
+      "purpose": "支持一个决定的定向调研"
+    },
+    {
+      "stage": "map",
+      "skill": "game-wayfinder",
+      "purpose": "未知问题与决策路线"
+    },
+    {
+      "stage": "design",
+      "skill": "game-design-translation",
+      "purpose": "感受到系统与参数的推导"
+    },
+    {
+      "stage": "prototype",
+      "skill": "game-prototype",
+      "purpose": "可体验候选与比较"
+    },
+    {
+      "stage": "implement",
+      "skill": "game-implementation",
+      "purpose": "完整可玩闭环与修复"
+    },
+    {
+      "stage": "verify",
+      "skill": "game-verification",
+      "purpose": "工程、设计与体验分层验证"
+    },
+    {
+      "stage": "retro",
+      "skill": "game-retrospective",
+      "purpose": "方法与工具复盘"
+    }
+  ]
+}

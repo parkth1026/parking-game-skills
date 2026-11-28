@@ -1,0 +1,7 @@
+interface:
+  display_name: "game-wayfinder"
+  short_description: "决策地图与未知问题导航"
+  default_prompt: "使用 $game-wayfinder 处理当前项目任务，并保留方向、问题与证据的交接。"
+
+policy:
+  allow_implicit_invocation: true

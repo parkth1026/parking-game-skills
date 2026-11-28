@@ -1,0 +1,7 @@
+interface:
+  display_name: "game-research"
+  short_description: "支持当前决定的定向调研"
+  default_prompt: "使用 $game-research 处理当前项目任务，并保留方向、问题与证据的交接。"
+
+policy:
+  allow_implicit_invocation: true
